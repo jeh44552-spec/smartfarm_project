@@ -1,0 +1,4 @@
+RPi.GPIO==0.7.1
+adafruit-circuitpython-dht
+pyserial
+pandas

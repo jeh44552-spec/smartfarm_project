@@ -1,0 +1,14 @@
+# 가상환경 제외
+venv/
+__pycache__/
+*.pyc
+
+# 데이터베이스 및 로그 제외 (코드는 올리고 데이터는 제외)
+data/*.db
+data/*.csv
+logs/*.log
+backups/
+reports/
+
+# 민감한 키 파일이 있다면 제외 (현재는 없으므로 생략 가능)
+# config/secret.json

@@ -1,0 +1,27 @@
+{
+  "general": {
+    "system_name": "SmartFarm_AI_v1",
+    "active_growth_stage": "seedling"
+  },
+  "intervals": {
+    "sensor_read": 10,
+    "ai_check": 60,
+    "data_save": 60
+  },
+  "thresholds": {
+    "tds_target_min": 500.0,
+    "pump_dosing_time": 2.0,
+    "temp_max": 28,
+    "temp_min": 20,
+    "humidity_min": 60
+  },
+  "database": {
+    "path": "../data/smartfarm.db"
+  },
+  "ai_model": {
+    "path": "../models/plant_classifier.tflite",
+    "img_width": 224,
+    "img_height": 224,
+    "class_names": ["growing", "harvest", "seedling", "unhealthy"]
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "sensors": { "dht": 4, "tds": "A0_ARDUINO" },
+  "actuators": { "nutrient_pump": "D2_ARDUINO" }
+}

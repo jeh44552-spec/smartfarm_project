@@ -1,0 +1,34 @@
+{
+  "seedling": {
+    "stage_name": "새싹/모종",
+    "thresholds": {
+      "tds_target_min": 400.0,
+      "pump_dosing_time": 1.5,
+      "temp_max": 25.0
+    }
+  },
+  "growing": {
+    "stage_name": "성장기",
+    "thresholds": {
+      "tds_target_min": 900.0,
+      "pump_dosing_time": 3.0,
+      "temp_max": 28.0
+    }
+  },
+  "harvest": {
+    "stage_name": "수확기",
+    "thresholds": {
+      "tds_target_min": 600.0,
+      "pump_dosing_time": 2.0,
+      "temp_max": 24.0
+    }
+  },
+  "unhealthy": {
+    "stage_name": "상태 나쁨 (주의)",
+    "thresholds": {
+      "tds_target_min": 1000.0,
+      "pump_dosing_time": 5.0,
+      "temp_max": 26.0
+    }
+  }
+}
